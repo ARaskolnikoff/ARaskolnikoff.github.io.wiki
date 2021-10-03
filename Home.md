@@ -1,3 +1,3 @@
 ## Деловая игра
 
-### [Отчет | Деловая игра](https://github.com/username/username.github.io/wiki/Деловая-игра)
+### [Отчет | Деловая игра](https://github.com/username/usernamegithub.io/wiki/Деловая-игра)
