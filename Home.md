@@ -10,4 +10,4 @@
 
 ## Курсовой проект
 
-### [Отчет | Курсовой проект](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io/wiki/Деловая-игра)
+### [Отчет | Курсовой проект](https://github.com/ARaskolnikoff/ARaskolnikoff.github.io/wiki/Курсовой-проект)
